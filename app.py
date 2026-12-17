@@ -5,7 +5,7 @@ from html import escape
 from pathlib import Path
 from wsgiref.simple_server import make_server
 
-TITLE = "Nguyễn Trí Nhân - DH52301362 - V2"
+TITLE = "NTN-DH23_TH01 - V3"
 DB = Path(os.getenv("DATA_DIR", "data")) / "users.db"
 
 
